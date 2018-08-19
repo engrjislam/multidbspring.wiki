@@ -1,6 +1,6 @@
 # Welcome to the multidbspring wiki!
 
-The main idea behind this application is to show how multiple database can be used for a large application (though this application is quite small but the idea could be same!). In the application we will grab data from diferent databases  by looking some part from the URL. 
+The main idea behind this application is to show how multiple databases can be used for a large application (though this application is quite small but the idea could be the same!). In the application, we will grab data from different databases by looking some part from the URL. 
 
 > ## Initial setup 
 
@@ -13,7 +13,7 @@ Let's have a look at the initial plan to build this project
 > ## DB preparation
 
 #### _DB creation_
-First thing first, let's create 3 diferent databases named **_multidb1_**, **_multidb2_**; and **_multidb3_**. In this case, I use the **_`pgAdmin 4`_** panel to create DBs -- 
+First thing first, let's create 3 different databases named **_multidb1_**, **_multidb2_**; and **_multidb3_**. In this case, I use the **_`pgAdmin 4`_** panel to create DBs -- 
 
 * multidb1
 * multidb2
@@ -43,21 +43,26 @@ Now, change at least first row for **_multidb2_** and **_multidb3_** (because we
 
 > ## DNS preparation
 
-I was using my `windows PC` while making this project. DNS can be set by adding following lines of codes to **_`C:\Windows\System32\drivers\etc\hosts`_** -- 
+I was using my `windows PC` while making this project. DNS can be set by adding the following lines of codes to **_`C:\Windows\System32\drivers\etc\hosts`_** -- 
 
     127.0.0.1    maindatabase.multidbtut.com
     127.0.0.1    seconddatabase.multidbtut.com
     127.0.0.1    thirddatabase.multidbtut.com
 
-Let's clear the DNS cache and reactive the it by applying command as follows -- 
+Let's clear the DNS cache and reactive it by applying command as follows -- 
 
     ipconfig /flushdns
     ipconfig /displaydns
 
-Our initial target was to deploy a single application that will access 3 diferent databases and shows the result depending on the URL. 
+Our initial target was to deploy a single application that will access 3 different databases and shows the result depending on the URL. 
 
     Searching string in URL            Target accessed database
     -----------------------------------------------------------
     main                               multidb1
     second                             multidb2
     third                              multidb2
+
+> ## Creating `multidbspring` project
+
+There are many ways to create a spring project / application. But springboot makes the process much much easier even compared to IDE (like Intellij IDEA, Netbeans, Eclipse). **_Springboot_** introduces [SPRING INITIALIZR](https://start.spring.io/) to create any project from the scractch. Any build tool (_`maven`_ or _`gradle`_) can be used for this purpose. But at first we will use maven and then we will convert it into gradle (or vice-versa). So, no more discussion and let's dive into the processes ...
+
