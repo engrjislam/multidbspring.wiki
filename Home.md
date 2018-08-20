@@ -13,6 +13,10 @@ The main idea behind this application is to show how multiple databases can be u
 * [DNS preparation](https://github.com/engrjislam/multidbspring/wiki#dns-preparation)
 * [Creating multidbspring project](https://github.com/engrjislam/multidbspring/wiki#creating-multidbspring-project)
 * [multidbspring project structure](https://github.com/engrjislam/multidbspring/wiki#multidbspring-project-structure)
+* [Configuring the project](https://github.com/engrjislam/multidbspring/wiki#configuring-the-project)
+* [Converting `maven` to `gradle` project](https://github.com/engrjislam/multidbspring/wiki#converting-maven-to-gradle-project)
+* [Running the project](https://github.com/engrjislam/multidbspring/wiki#running-the-project)
+* [References](https://github.com/engrjislam/multidbspring/wiki#running-the-project)
 
 ***
 
@@ -231,5 +235,11 @@ To run this project you must have --
 Let's run the project with 
 * Maven -- `mvn spring-boot:run`
 * Gradle -- `gradle bootRun`
+
+***
+
+## References
+1. [Multi Database Application with Spring Boot](https://medium.com/@paulushc/multi-database-application-with-spring-boot-777aaf5a1e4e)
+2. [Using multiple datasources with Spring Boot and Spring Data 💈 ⇄🌱 ⇄ 💈](https://medium.com/@joeclever/using-multiple-datasources-with-spring-boot-and-spring-data-6430b00c02e7)
 
 That's all ...
