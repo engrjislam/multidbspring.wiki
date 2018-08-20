@@ -72,17 +72,8 @@ Go to [SPRING INITIALIZR](https://start.spring.io/) and then do followings --
 
 Specify 
 
-* `build tool`, `language` and `springboot version` -- 
-  * Maven Project,
-  * Java; and 
-  * 1.5.15
-* `Group`
-  * com.maxpro
-* `Artifact`
-  * multidbspring
-* `Search for dependencies`
-  * JPA
-  * Rest Repositories
-  * PostgreSQL
+* build tool, language and springboot version -- **_Maven Project_**, **_Java_**; and **_1.5.15_**
+* Group and Artifact -- **_com.maxpro_** and **_multidbspring_**
+* Search for dependencies -- **_JPA_**, **_Rest Repositories_**; and **_PostgreSQL_**.
 
 and Generate project.
