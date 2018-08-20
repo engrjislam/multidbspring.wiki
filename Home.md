@@ -16,7 +16,7 @@ The main idea behind this application is to show how multiple databases can be u
 * [Configuring the project](https://github.com/engrjislam/multidbspring/wiki#configuring-the-project)
 * [Converting `maven` to `gradle` project](https://github.com/engrjislam/multidbspring/wiki#converting-maven-to-gradle-project)
 * [Running the project](https://github.com/engrjislam/multidbspring/wiki#running-the-project)
-* [References](https://github.com/engrjislam/multidbspring/wiki#running-the-project)
+* [References](https://github.com/engrjislam/multidbspring/wiki#references)
 
 ***
 
