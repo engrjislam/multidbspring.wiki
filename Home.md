@@ -2,15 +2,30 @@
 
 The main idea behind this application is to show how multiple databases can be used for a large application (though this application is quite small but the idea could be the same!). In the application, we will grab data from different databases by looking some part from the URL. 
 
-> ## Initial setup 
+***
+
+# Table of contents
+* [Initial setup](https://github.com/engrjislam/multidbspring/wiki#initial-setup)
+* [DB preparation](https://github.com/engrjislam/multidbspring/wiki#db-preparation)
+  * [DB creation](https://github.com/engrjislam/multidbspring/wiki#db-creation)
+  * [Table creation](https://github.com/engrjislam/multidbspring/wiki#db-creation)
+  * [Dummy data insertion](https://github.com/engrjislam/multidbspring/wiki#dummy-data-insertion)
+* [DNS preparation](https://github.com/engrjislam/multidbspring/wiki#dns-preparation)
+* [Creating multidbspring project](https://github.com/engrjislam/multidbspring/wiki#creating-multidbspring-project)
+* [multidbspring project structure](https://github.com/engrjislam/multidbspring/wiki#multidbspring-project-structure)
+
+***
+
+## Initial setup 
 
 Let's have a look at the initial plan to build this project
 
 * Springboot
 * PostgreSQL
 
+***
 
-> ## DB preparation
+## DB preparation
 
 #### _DB creation_
 First thing first, let's create 3 different databases named **_multidb1_**, **_multidb2_**; and **_multidb3_**. In this case, I use the **_`pgAdmin 4`_** panel to create DBs -- 
@@ -41,7 +56,9 @@ Now, let's populate some (let say 1000 rows) dummy data and insert them on every
 
 Now, change at least first row for **_multidb2_** and **_multidb3_** (because we will observe detail about the first person from all the databases as for testing!!). 
 
-> ## DNS preparation
+***
+
+## DNS preparation
 
 I was using my `windows PC` while making this project. DNS can be set by adding the following lines of codes to **_`C:\Windows\System32\drivers\etc\hosts`_** -- 
 
@@ -62,7 +79,9 @@ Our initial target was to deploy a single application that will access 3 differe
     second                             multidb2
     third                              multidb2
 
-> ## Creating `multidbspring` project
+***
+
+## Creating `multidbspring` project
 
 There are many ways to create a spring project/application. But springboot makes the process much much easier even compared to IDE (like IntelliJ IDEA, Netbeans, Eclipse). **_Springboot_** introduces [SPRING INITIALIZR](https://start.spring.io/) to create any project from the scratch. Any build tool (_`maven`_ or _`gradle`_) can be used for this purpose. But at first, we will use maven and then we will convert it into gradle (or vice-versa). So, no more discussion and let's dive into the processes ...
 
@@ -78,7 +97,9 @@ Specify
 
 and Generate project. Now download and unzip to it your project location. 
 
-> ## `multidbspring` project structure
+***
+
+## `multidbspring` project structure
 
 We used Intellij IDEA for this project and look a bit at the project structure. Here `com.maxpro` is the main package. Let's start adding some code to this project. In this project we will try to follow MVC (_**M**odel_ _**V**iew_ _**C**ontroller_) pattern to build this project successful. We will organize everything as follows (of course under main package e.g. `com.maxpro`) --
 
