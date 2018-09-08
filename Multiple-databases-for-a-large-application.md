@@ -1,5 +1,4 @@
 # How multiple databases can be used for a large application?
-
 The main idea behind this application is to show how multiple databases can be used for a large application (though this application is quite small but the idea could be the same!). In the application, we will grab data from different databases by looking some part from the URL. 
 
 Table of contents
@@ -28,7 +27,6 @@ Let's have a look at the initial plan to build this project
 
 DB preparation
 --------------
-
 #### _DB creation_
 First thing first, let's create 3 different databases named **_multidb1_**, **_multidb2_**; and **_multidb3_**. In this case, I use the **_`pgAdmin 4`_** panel to create DBs -- 
 
@@ -228,17 +226,3 @@ References
 2. [Using multiple datasources with Spring Boot and Spring Data 💈 ⇄🌱 ⇄ 💈](https://medium.com/@joeclever/using-multiple-datasources-with-spring-boot-and-spring-data-6430b00c02e7)
 
 That's all ...
-
-Conclusion
-----------
-A proverb goes that _**Knowledge is power**_. I always warmly welcome you to share your knowledge with me and others to make things easy and better enough to understand and implement as it should be. Please let me know if you find anything wrong with this simple but essential step for me as well as others.
-
-***
-
-```
-BOOM you are good to go!
-(-_-)
-$ Happy Coding!!
-(-_-) 
-Cheel <==> Cheer
-```
