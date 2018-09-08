@@ -1,6 +1,6 @@
 
 ***
-< Previous | [Prerequisites](https://github.com/engrjislam/multidbspring/wiki/DB-preparation)
+< Previous | [Prerequisites](https://github.com/engrjislam/multidbspring/wiki/Prerequisites)
 ***
 
 
@@ -43,5 +43,5 @@ Now, let's populate some (let say 1000 rows) dummy data and insert them on every
 Now, change at least first row for **_multidb2_** and **_multidb3_** (because we will observe detail about the first person from all the databases as for testing!!). 
 
 ***
-Next| [Prerequisites](https://github.com/engrjislam/multidbspring/wiki/DB-preparation) >
+Next| [DNS preparation](https://github.com/engrjislam/multidbspring/wiki/DNS-preparation) >
 ***
