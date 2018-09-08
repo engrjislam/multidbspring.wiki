@@ -5,7 +5,7 @@
   * [Dummy data insertion](https://github.com/engrjislam/multidbspring/wiki/DB-preparation#dummy-data-insertion)
 * [DNS preparation](https://github.com/engrjislam/multidbspring/wiki/DNS-preparation)
 * [Creating multidbspring project](https://github.com/engrjislam/multidbspring/wiki/Creating-multidbspring-project)
-* [multidbspring project structure](https://github.com/engrjislam/multidbspring/wiki/Project-structure)
+* [Project structure](https://github.com/engrjislam/multidbspring/wiki/Project-structure)
 * [Configuring the project](https://github.com/engrjislam/multidbspring/wiki/Configuring-the-project)
 * [Converting `maven` to `gradle` project](https://github.com/engrjislam/multidbspring/wiki/Converting-maven-to-gradle-project)
 * [Running the project](https://github.com/engrjislam/multidbspring/wiki/Running-the-project)
