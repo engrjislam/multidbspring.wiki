@@ -10,4 +10,3 @@
 * [Converting `maven` to `gradle` project](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#converting-maven-to-gradle-project)
 * [Running the project](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#running-the-project)
 * [References](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#references)
-* [Conclusion](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#conclusion)
