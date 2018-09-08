@@ -1,5 +1,5 @@
-* [Initial setup](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#initial-setup)
-* [DB preparation](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#db-preparation)
+* [Prerequisites](https://github.com/engrjislam/multidbspring/wiki/DB-preparation)
+* [DB preparation](https://github.com/engrjislam/multidbspring/wiki/DB-preparation)
   * [DB creation](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#db-creation)
   * [Table creation](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#db-creation)
   * [Dummy data insertion](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#dummy-data-insertion)
