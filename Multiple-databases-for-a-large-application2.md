@@ -18,12 +18,6 @@ Table of contents
 * [Conclusion](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#conclusion)
 
 
-Initial setup 
-----------------
-Let's have a look at the initial plan to build this project
-
-* Springboot
-* PostgreSQL
 
 
 
