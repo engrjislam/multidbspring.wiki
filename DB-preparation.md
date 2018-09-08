@@ -1,3 +1,9 @@
+
+***
+< Previous | [Prerequisites](https://github.com/engrjislam/multidbspring/wiki/DB-preparation)
+***
+
+
 DB preparation
 --------------
 #### _DB creation_
@@ -35,3 +41,7 @@ Now, let's populate some (let say 1000 rows) dummy data and insert them on every
     insert into PERSONS (id, first_name, last_name, email, gender) values (5, 'Dorothy', 'Larson', 'dlarson4@elegantthemes.com', 'Female');
 
 Now, change at least first row for **_multidb2_** and **_multidb3_** (because we will observe detail about the first person from all the databases as for testing!!). 
+
+***
+Next| [Prerequisites](https://github.com/engrjislam/multidbspring/wiki/DB-preparation) >
+***
