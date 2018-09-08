@@ -1,3 +1,7 @@
+***
+< Previous | [Configuring the project](https://github.com/engrjislam/multidbspring/wiki/Configuring-the-project)
+***
+
 Converting `maven` to `gradle` project
 --------------------------------------
 `Maven` project must have a config file named `pom.xml` where `Gradle` project has `build..gradle`. In our case, `pom.xml` is created by [SPRING INITIALIZR](https://start.spring.io/). Then we convert this project into a gradle project by creating `build.gradle` containing --
@@ -40,3 +44,7 @@ Converting `maven` to `gradle` project
     bootRun {
         systemProperties System.properties
     }
+
+***
+Next | [Running the project](https://github.com/engrjislam/multidbspring/wiki/Running-the-project) >
+****
