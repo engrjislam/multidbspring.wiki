@@ -1,7 +1,7 @@
 * [Prerequisites](https://github.com/engrjislam/multidbspring/wiki/DB-preparation)
 * [DB preparation](https://github.com/engrjislam/multidbspring/wiki/DB-preparation)
   * [DB creation](https://github.com/engrjislam/multidbspring/wiki/DB-preparation#db-creation)
-  * [Table creation](https://github.com/engrjislam/multidbspring/wiki/DB-preparation#db-creation)
+  * [Table creation](https://github.com/engrjislam/multidbspring/wiki/DB-preparation#table-creation)
   * [Dummy data insertion](https://github.com/engrjislam/multidbspring/wiki/DB-preparation#dummy-data-insertion)
 * [DNS preparation](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#dns-preparation)
 * [Creating multidbspring project](https://github.com/engrjislam/multidbspring/wiki/Multiple-databases-for-a-large-application#creating-multidbspring-project)
