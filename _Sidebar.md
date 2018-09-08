@@ -1,5 +1,5 @@
 * [Home](https://github.com/engrjislam/multidbspring/wiki)
-* [Prerequisites](https://github.com/engrjislam/multidbspring/wiki/DB-preparation)
+* [Prerequisites](https://github.com/engrjislam/multidbspring/wiki/Prerequisites)
 * [DB preparation](https://github.com/engrjislam/multidbspring/wiki/DB-preparation)
   * [DB creation](https://github.com/engrjislam/multidbspring/wiki/DB-preparation#db-creation)
   * [Table creation](https://github.com/engrjislam/multidbspring/wiki/DB-preparation#table-creation)
