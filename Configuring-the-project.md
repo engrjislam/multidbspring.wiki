@@ -1,3 +1,7 @@
+***
+< Previous | [Project structure](https://github.com/engrjislam/multidbspring/wiki/Project-structure)
+***
+
 Configuring the project 
 -----------------------
 Let's have a close look at the **_`.pom`_** file. The database(s) will be connected at the runtime. So, we need to configure 4 files before running this project and those are --
@@ -52,3 +56,7 @@ All 3 DB config files (___DatabaseMain.java___, ___DatabaseSecond.java___; and _
     * multidb3
 * `username` -- DB username
 * `password` -- DB password
+
+***
+Next | [Converting `maven` to `gradle` project](https://github.com/engrjislam/multidbspring/wiki/Converting-maven-to-gradle-project) >
+***
