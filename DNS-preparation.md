@@ -1,3 +1,7 @@
+***
+< Previous | [DB preparation](https://github.com/engrjislam/multidbspring/wiki/DB-preparation)
+***
+
 DNS preparation
 ---------------
 I was using my `windows PC` while making this project. DNS can be set by adding the following lines of codes to **_`C:\Windows\System32\drivers\etc\hosts`_** -- 
@@ -18,3 +22,7 @@ Our initial target was to deploy a single application that will access 3 differe
     main                               multidb1
     second                             multidb2
     third                              multidb2
+
+***
+Next | [Creating multidbspring project](https://github.com/engrjislam/multidbspring/wiki/Creating-multidbspring-project) >
+***
