@@ -15,5 +15,5 @@ We used Intellij IDEA for this project and look a bit at the project structure. 
 We need another directory `docx/database` to put the database and/or table structure (query) that is implemented on this application as described on DB preparation, Table creation and Dummy data insertion section of this project.
 
 ***
-[Configuring the project](https://github.com/engrjislam/multidbspring/wiki/Configuring-the-project)
+Next | [Configuring the project](https://github.com/engrjislam/multidbspring/wiki/Configuring-the-project)
 ***
